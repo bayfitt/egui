@@ -335,4 +335,4 @@ significant_drop_tightening = "allow" # Too many false positives
 # Also carries the macOS quit-as-close, accent picker, Wayland file drop, Wayland runtime globals,
 # macOS scale-change redraw and Windows minimum size patches: crmne/winit apps-0.30.
 # `ScrollSource` for egui-winit comes from crmne/winit#15; pin its PR head until it merges.
-winit = { git = "https://github.com/crmne/winit", rev = "231f43e8fb9bf4ae4be2f0980ae23213f379f955" }
+winit = { git = "https://github.com/crmne/winit", rev = "8e0cf0bfefd96b1a11c1c0ec401f1e97f6e2c90c" }
